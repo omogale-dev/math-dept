@@ -1,0 +1,12 @@
+{
+  "name": "MathDept Connect",
+  "short_name": "MathDept",
+  "description": "One place for the Mathematics Department.",
+  "start_url": "/dashboard",
+  "display": "standalone",
+  "background_color": "#07060d",
+  "theme_color": "#07060d",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
